@@ -1,0 +1,13 @@
+{
+  "name": "arena-mabar-backend",
+  "version": "1.0.0",
+  "description": "Server untuk game mabar 2D",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
